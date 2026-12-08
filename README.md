@@ -1,5 +1,11 @@
 # Funniest CAPTCHA One-Liner — v2
 
+[![make.fun · u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/Namskuy/funniest-captcha-one-liner-v2/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/Namskuy/funniest-captcha-one-liner-v2/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
+
+Built for the [make.fun bounty "Funniest CAPTCHA One-Liner"](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15).
+
 Bismillah.
 
 Make.fun entry (program/v1) for the **Funniest CAPTCHA One-Liner** competition
