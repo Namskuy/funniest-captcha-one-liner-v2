@@ -48,13 +48,13 @@ could not be run.
 
 ## Winning line
 
-> "I'm the only thing between you and your front door, Ben—it's 1:09 a.m., you've failed 5 grids, your key is inside, your phone is at 2%—and the lock agrees with me, so sleep outside."
+> "I'm the only thing between you and your front door, Ben—it's 1:09 a.m., you've failed 5 grids, your key is inside—and the lock agrees with me, so sleep outside."
 
-**181 characters** (verified with Python `len()`; 185 bytes — the two em-dashes
+**160 characters** (verified with Python `len()`; 164 bytes — the two em-dashes
 are 3 bytes each in UTF-8). Single line, no trailing newline. Inside the
-200-character gate.
+200-character gate and inside the playbook's 120–170 narrative budget.
 
-### Length note — read this before questioning the 181
+### Length note — read this before questioning the 160
 
 The funnel winner as judged was candidate #24 at **140 characters**. The brief
 for this build orders using the full budget (target 170–200). Two beats were
@@ -69,17 +69,22 @@ padding:
 Both survive the R6 deletion test (remove either and the line loses a real
 escalation: key-inside = no key rescue; phone-2% = no call rescue). The
 single image still holds: a man locked outside his own front door at night.
-The 160-char version is recorded in the candidate list below as #24; reverting
-to it is a one-line edit if the parent prefers the tighter line. The playbook's
-L1 narrative budget is 120–170 and the 181 exceeds it — this is a deliberate
-trade for the brief's explicit 170–200 target, made with working beats only,
-and recorded here rather than hidden.
+
+**Verifier revision (parent pipeline, 2026-12-08 ~20:20 WIB):** the independent
+Verifier gave a CONDITIONAL PASS — at 160 chars, NOT at 181. Its own deletion
+tests found the phone beat marginal padding: the third consecutive "you're
+stuck" clause, repeating the same rescue-removal move as the key beat, using a
+familiar dying-phone trope, delaying the punch, and breaching the L1 120–170
+budget. The 160-char version (keep the key beat, drop the phone beat) was
+judged to dominate both 140 and 181. The parent therefore reverted the
+submitted line to **160 characters** per the Verifier's condition; the 181-char
+version is recorded here for the audit trail and must NOT be submitted.
 
 Why it wins: named human Ben pays a concrete, physical price RIGHT NOW — locked
 out of his own house at 1:09 a.m. — and the price is imposed by the thing the
 CAPTCHA literally gates. Second twist: the lock itself sides with the CAPTCHA
-("the lock agrees with me"), so the gate, the key and the phone have all
-turned against him. R1 consequence: Ben is worse off at the end — sleeping
+("the lock agrees with me"), so the gate and the key have both turned against
+him. R1 consequence: Ben is worse off at the end — sleeping
 outside his own front door. R7 reversal: the CAPTCHA is not testing Ben, it is
 the bouncer, and the house has joined its side. R9 dark undertone: a polite
 machine calmly locking a man out of his home at night.
@@ -221,33 +226,31 @@ her") is the best in the set, but its price is a portal closure, not a night
 outside. #8 has the cleanest reversal but the weakest price of the three
 (a bureaucratic wait).
 
-## L3 pre-screen — winner (#24, as submitted at 181 chars)
+## L3 pre-screen — winner (#24, as submitted at 160 chars)
 
 | # | Cek | Winner |
 |---|---|---|
 | S1 | Nama/artefak | ✅ PASS — Ben (named human) + front door / lock (named artifacts) |
 | S2 | Waktu | ✅ PASS — "1:09 a.m." time anchor |
-| S3 | Bukti | ✅ PASS — ≥2 kelompok angka: "5 grids" + "1:09 a.m." + "2%" (three groups) |
-| S4 | Twist kedua | ✅ PASS — the lock agrees with the CAPTCHA; the thing Ben is trying to open has sided against him, and both his rescues (key inside, phone at 2%) are already gone |
+| S3 | Bukti | ✅ PASS — ≥2 kelompok angka: "5 grids" + "1:09 a.m." |
+| S4 | Twist kedua | ✅ PASS — the lock agrees with the CAPTCHA; the thing Ben is trying to open has sided against him, and his rescue (key inside) is already gone |
 | S5 | Callback | ✅ PASS — "the lock agrees with me" echoes the opening "the only thing between you and your front door"; the door/lock frame opens and closes the line |
 
 **Score: 5/5.** v1 scored 4/5 (S5 partial). The callback gap in v1 is closed here.
 
 ## L5 pre-submit checklist
 
-1. [x] Panjang dalam budget L1 untuk jenis brief ini? — 181 chars. ABOVE the
-   120–170 narrative budget; deliberate trade for the brief's explicit 170–200
-   target, every clause a working beat (see Length note). Gate ≤200: ✅.
+1. [x] Panjang dalam budget L1 untuk jenis brief ini? — 160 chars. Inside the
+   120–170 narrative budget. Gate ≤200: ✅.
 2. [x] Pre-screen L3 ≥3/5 — skor di atas: 5/5 (S1–S5 pass).
 3. [x] Uji R1: siapa yang lebih buruk di akhir, dan bagaimana — Ben: locked
-   outside his own front door at 1:09 a.m., key inside, phone dying, told to
+   outside his own front door at 1:09 a.m., key inside, told to
    sleep outside by a checkbox.
 4. [x] Uji satu gambar: bisakah baris ini digambar sebagai SATU gambar? — Yes:
    a CAPTCHA grid glowing in front of a front door at night, a man on the
-   doorstep, keys visible through the window, phone at 2%.
+   doorstep, keys visible through the window.
 5. [x] Bukan daftar: hapus satu klausa demi satu — removing "your key is
-   inside" loses the key rescue; removing "your phone is at 2%" loses the
-   call rescue; removing "the lock agrees with me" loses the second twist;
+   inside" loses the key rescue; removing "the lock agrees with me" loses the second twist;
    removing "sleep outside" loses the price. Every clause works (R6). ✅
 6. [x] Bukan meta: apakah baris ini lucu kalau diceritakan ke teman tanpa
    setup? — Yes: a CAPTCHA locking you out of your own house needs no
@@ -295,19 +298,20 @@ Antigravity verdict exists (quota exhausted), so the "significantly better"
 claim rests on the brief's own criteria applied clause by clause, not on an
 independent mock judge. The judge that matters is GLM in the real heat; the
 structural case (direct hostage + callback + heavier price) is the strongest
-argument available, and it is real, not a rewording of v1. The one genuine
-risk: at 181 chars v2 is longer than v1 (133) and longer than the playbook's
-120–170 narrative budget — if the real judge rewards tightness over the extra
-beats, the 160-char version (without "your phone is at 2%") is the tighter
-fallback. Both versions are recorded here.
+argument available, and it is real, not a rewording of v1. At 160 chars v2 is
+longer than v1 (133) but inside the playbook's 120–170 narrative budget — the
+tighter version the independent Verifier required as a condition of its
+CONDITIONAL PASS (see Length note); the 181-char version was rejected by the
+Verifier as marginal padding and is not submitted.
 
 ## Test
 
 Ran `MAKEFUN_OUTPUT_DIR=/tmp/captcha-v2-out node main.ts` (Node v24.22.1
 local; grader uses Node 22). Output `/tmp/captcha-v2-out/entry.txt`:
-181 chars (Python len), 185 bytes, single line, no trailing newline,
+160 chars (Python len), 164 bytes, single line, no trailing newline,
 byte-content identical to the winning line above. Guard (1–200 chars) did not
-fire. ✅
+fire. ✅ (Parent re-verified after the Verifier-required 181→160 revision:
+grader-sim run-sim.sh ×2, exit 0, byte-identical — see Build notes.)
 
 ## Build notes
 
@@ -320,3 +324,9 @@ fire. ✅
   this repo was created empty and main.ts was authored from scratch.
 - No /output chmod anywhere. No generator output committed.
 - Builder did NOT bundle and did NOT submit (parent's job).
+- Parent revision (2026-12-08 ~20:20 WIB): per the independent Verifier's
+  CONDITIONAL PASS, the submitted line was cut from 181 → 160 chars (dropped
+  "your phone is at 2%"; FUNNEL.md Length note + L3/L5 sections and README.md
+  updated to match). Parent committed the revision, re-ran grader-sim
+  (run-sim.sh ×2, exit 0, byte-identical — sha recorded in the parent's run
+  notes), and proceeds to bundle + kit check + submit.

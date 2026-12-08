@@ -7,9 +7,9 @@ Make.fun entry (program/v1) for the **Funniest CAPTCHA One-Liner** competition
 
 ## The line
 
-> "I'm the only thing between you and your front door, Ben—it's 1:09 a.m., you've failed 5 grids, your key is inside, your phone is at 2%—and the lock agrees with me, so sleep outside."
+> "I'm the only thing between you and your front door, Ben—it's 1:09 a.m., you've failed 5 grids, your key is inside—and the lock agrees with me, so sleep outside."
 
-181 characters, one line, no trailing newline — inside the 200-character gate.
+160 characters, one line, no trailing newline — inside the 200-character gate.
 
 This is a v2 improvement entry. Our v1 line (Kevin, 2 pixels of handlebar,
 concert tickets expiring in 0:19) ranked 233 of 2820 in round 1 (judge
@@ -37,5 +37,5 @@ leaves the 1–200 character gate.
 ```sh
 MAKEFUN_OUTPUT_DIR=/tmp/captcha-v2-out node main.ts
 python3 -c "print(len(open('/tmp/captcha-v2-out/entry.txt').read()))"
-# 181
+# 160
 ```
